@@ -1,3 +1,12 @@
 # Memória de briefings recentes — controle anti-repetição (nutrologia)
 # Mantido automaticamente pela routine. Registra assuntos dos últimos ~7 dias.
 # A routine adiciona entradas ao final e remove as com mais de 7 dias.
+
+- data: 2026-06-01
+  itens:
+    - assunto: "ada2026-pipeline-obesidade"
+      manchete: "ADA 2026: enicepatide, petrelintide, CagriSema e zenagamtide entram em foco"
+    - assunto: "orforglipron-aprovacao-fda"
+      manchete: "Orforglipron (Foundayo) aprovado pela FDA: primeiro GLP-1RA de pequena molécula para obesidade"
+    - assunto: "calcio-vitd-sem-beneficio-fraturas-idosos"
+      manchete: "Meta-análise BMJ questiona suplementação rotineira de cálcio e vitamina D em idosos"
