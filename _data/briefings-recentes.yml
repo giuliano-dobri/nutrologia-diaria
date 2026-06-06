@@ -10,3 +10,16 @@
       manchete: "Orforglipron (Foundayo) aprovado pela FDA: primeiro GLP-1RA de pequena molécula para obesidade"
     - assunto: "calcio-vitd-sem-beneficio-fraturas-idosos"
       manchete: "Meta-análise BMJ questiona suplementação rotineira de cálcio e vitamina D em idosos"
+
+- data: 2026-06-06
+  itens:
+    - assunto: "fda-503b-glp1-compounding-ban"
+      manchete: "FDA propõe excluir semaglutida, tirzepatida e liraglutida da lista 503B de compostos"
+    - assunto: "tirzepatida-semaglutida-network-meta-analysis"
+      manchete: "Meta-análise em rede 28 ECRs: tirzepatida supera semaglutida em 6,1% de redução de peso"
+    - assunto: "masld-aisf-guideline-2026"
+      manchete: "Diretriz AISF 2026: resmetirom e semaglutida como únicos fármacos com eficácia histológica em MASH"
+    - assunto: "semaglutida-dm1-obesidade-nejm-evidence"
+      manchete: "Semaglutida em DM tipo 1 com obesidade: 36% vs 0% atingem endpoint composto (NEJM Evidence)"
+    - assunto: "micronutrientes-depressao-nhanes"
+      manchete: "Cinco micronutrientes (Fe, VitD, Cu, Se, B6) associados a 25–52% menor odds de depressão (NHANES)"
